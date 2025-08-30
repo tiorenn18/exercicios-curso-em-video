@@ -1,0 +1,11 @@
+nome = str(input('escreva seu nome: '))
+
+print(f' O seu nome possui {len(nome)} caracteres. ')
+print(f' Seu nome em letra maisculas {nome.upper()} .')
+print(f' Seu nome em letras minusculas {nome.lower()} .')
+print(f' A primeira letra do seu Nome é {nome[0]}')
+print(f' A ultima letra do seu Nome é {nome[-1]}')
+print(f' A letra A de se localiza no {nome.find('a')}o. caracter')
+print(f' O ascii de A é igual {ord('A')}')
+print(f' a letra de cogigo 65 é {chr(65)}')
+print(f'o nome ao contraio é {nome[::-1]}')
